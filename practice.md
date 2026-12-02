@@ -1,2 +1,1 @@
-Hello this is my friend account
-this is the second part of my practice.
+Hello, i am batyr and this is my own text
